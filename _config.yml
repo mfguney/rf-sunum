@@ -1,0 +1,33 @@
+# GitHub Pages sitesi: https://mfguney.github.io/rf-sunum/
+title: RF ve Anten Külliyatı
+description: Frekans bantları, kablosuz teknolojiler, antenler, PCB yerleşimi, radar ve tasarım programları. Türkçe, sıfırdan ileri düzeye.
+lang: tr
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+exclude: [testler, requirements.txt]
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
+bolumler:
+  - {sira: 1, ad: "Temeller", yol: /docs/01-temeller.html}
+  - {sira: 2, ad: "Frekans haritası", yol: /docs/02-frekans-haritasi.html}
+  - {sira: 3, ad: "Modülasyon ve erişim", yol: /docs/03-modulasyon-ve-erisim.html}
+  - {sira: 4, ad: "Kablosuz teknolojiler", yol: /docs/04-kablosuz-teknolojiler.html}
+  - {sira: 5, ad: "Radar ve algılama", yol: /docs/05-radar.html}
+  - {sira: 6, ad: "Konumlama", yol: /docs/06-konumlama.html}
+  - {sira: 7, ad: "RF donanımı", yol: /docs/07-rf-donanimi.html}
+  - {sira: 8, ad: "İletim hattı ve eşleme", yol: /docs/08-iletim-hatti-ve-esleme.html}
+  - {sira: 9, ad: "Anten temelleri", yol: /docs/09-anten-temelleri.html}
+  - {sira: 10, ad: "Anten türleri", yol: /docs/10-anten-turleri.html}
+  - {sira: 11, ad: "Çok bant, MIMO ve diziler", yol: /docs/11-cok-bant-mimo-dizi.html}
+  - {sira: 12, ad: "PCB ve yerleşim", yol: /docs/12-pcb-ve-yerlesim.html}
+  - {sira: 13, ad: "Tasarım programları", yol: /docs/13-tasarim-programlari.html}
+  - {sira: 14, ad: "Ölçüm ve ayar", yol: /docs/14-olcum-ve-ayar.html}
+  - {sira: 15, ad: "Mevzuat, EMC ve güvenlik", yol: /docs/15-mevzuat-emc-guvenlik.html}
+  - {sira: 16, ad: "Çip kataloğu", yol: /docs/16-cip-katalogu.html}
+  - {sira: 17, ad: "Örnek projeler", yol: /docs/17-ornek-projeler.html}
+  - {sira: 18, ad: "Sorun giderme ve başvuru", yol: /docs/18-sorun-giderme.html}
+  - {sira: 19, ad: "Kaynaklar", yol: /docs/19-kaynaklar.html}

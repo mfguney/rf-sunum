@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.url == "/" or page.url == "/index.html" %}{{ site.title }}{% else %}{{ page.title }} · {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+<script>
+MathJax = {
+  tex: { inlineMath: [['$', '$']], displayMath: [['\\[', '\\]'], ['$$', '$$']] },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="gezinti">Bölümler</button>
+  <a class="ad" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <a class="kaynak" href="https://github.com/mfguney/rf-sunum">GitHub</a>
+</header>
+<div class="govde">
+  <nav id="gezinti" aria-label="Bölümler">
+    <ol>
+      {% for b in site.bolumler %}<li><a href="{{ b.yol | relative_url }}"{% if page.url == b.yol %} aria-current="page"{% endif %}><span>{{ b.sira }}</span>{{ b.ad }}</a></li>
+      {% endfor %}
+    </ol>
+    <a class="sunum" href="{{ '/RF-Kulliyati.pptx' | relative_url }}">Sunumu indir (.pptx)</a>
+  </nav>
+  <main id="icerik">
+{{ content }}
+  </main>
+</div>
+<script>
+(function () {
+  var d = document, m = d.getElementById('menu');
+  m.addEventListener('click', function () {
+    m.setAttribute('aria-expanded', d.body.classList.toggle('acik'));
+  });
+  d.querySelectorAll('main table').forEach(function (t) {
+    var k = d.createElement('div'); k.className = 'tablo'; k.tabIndex = 0;
+    t.parentNode.insertBefore(k, t); k.appendChild(t);
+  });
+  var g = d.querySelectorAll('code.language-mermaid');
+  if (!g.length) return;
+  var s = d.createElement('script');
+  s.src = 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js';
+  s.onload = function () {
+    g.forEach(function (c) {
+      var p = d.createElement('div'); p.className = 'mermaid'; p.textContent = c.textContent;
+      (c.closest('div.highlighter-rouge') || c.parentNode).replaceWith(p);
+    });
+    mermaid.initialize({ startOnLoad: false, theme: matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'neutral' });
+    mermaid.run();
+  };
+  d.head.appendChild(s);
+})();
+</script>
+</body>
+</html>
