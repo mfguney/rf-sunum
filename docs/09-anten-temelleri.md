@@ -65,7 +65,7 @@ Bir anteni anlatan sayılar ve fiziğin koyduğu sınır.
 
 ### Verim, yönlülük, kazanç
 
-$$G = \eta_{ışıma}\,D, \qquad G_{gerçekleşen} = (1-|\Gamma|^2)\,G$$
+$$G = \eta_{ışıma}\thinspace D, \qquad G_{gerçekleşen} = (1-|\Gamma|^2)\thinspace G$$
 
 Küçük cihazda D zaten 1,5-3 dBi arasındadır; iyi ile kötü tasarımı ayıran **verimdir**.
 

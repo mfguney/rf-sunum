@@ -1417,7 +1417,7 @@ ZL70103, ZL70323 modül; nRF54L15 (vücut dışı)
 
 Ortalama akım, olay enerjilerinin toplamıdır:
 
-$$I_{ort} = I_{uyku} + \sum_k \frac{I_k\,t_k}{T_k}$$
+$$I_{ort} = I_{uyku} + \sum_k \frac{I_k\thinspace t_k}{T_k}$$
 
 ```python
 def omur_yil(kapasite_mah, uyku_ua, olaylar, verim=0.8):

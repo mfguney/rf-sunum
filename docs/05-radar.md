@@ -150,7 +150,7 @@ Mesafe, hız ve açı ölçen radyo: darbe, CW, FMCW, UWB ve görüntüleme.
 
 ### Radar denklemi
 
-$$R_{max} = \left[\frac{P_t G_t G_r \lambda^2 \sigma\, T_{coh}}{(4\pi)^3\, kT_0\, F\, L\, SNR_{min}}\right]^{1/4}$$
+$$R_{max} = \left[\frac{P_t G_t G_r \lambda^2 \sigma\thinspace  T_{coh}}{(4\pi)^3\thinspace  kT_0\thinspace  F\thinspace  L\thinspace  SNR_{min}}\right]^{1/4}$$
 
 FMCW'de tutarlı toplama süresi $T_{coh}$ bir çerçevedeki etkin cıvıltı süresidir; tepe gücün yerini **enerji** alır.
 

@@ -111,7 +111,7 @@ Kural: ağ geçidine yakın cihaz SF7'de kalsın (ADR açık). SF12 pili ve kana
 
 ### Kapasite sınırı
 
-$$C = B\log_2(1+SNR), \qquad \left.\frac{E_b}{N_0}\right|_{min} = \ln 2 = -1{,}59\;dB$$
+$$C = B\log_2(1+SNR), \qquad \left.\frac{E_b}{N_0}\right|_{min} = \ln 2 = -1{,}59\thickspace dB$$
 
 ```python
 from rfkit.temel import shannon_bps
@@ -123,7 +123,7 @@ print(shannon_bps(125e3, -20) / 1e3)    # ~1.8 kbit/s: LoRa SF12 (0.293) sınır
 
 Sembol süresi $T_s = 2^{SF}/BW$. Yük sembolü sayısı (Semtech AN1200.13):
 
-$$n = 8 + \max\left(\left\lceil\frac{8PL - 4SF + 28 + 16\,CRC - 20\,IH}{4(SF - 2DE)}\right\rceil (CR+4),\;0\right)$$
+$$n = 8 + \max\left(\left\lceil\frac{8PL - 4SF + 28 + 16\thinspace CRC - 20\thinspace IH}{4(SF - 2DE)}\right\rceil (CR+4),\thickspace 0\right)$$
 
 ```python
 from rfkit import lora

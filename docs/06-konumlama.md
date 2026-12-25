@@ -48,7 +48,7 @@ Güçten, süreden, fazdan ve açıdan yer bulmak.
 
 ### Uçuş süresi ve saat hatası
 
-Tek yanlı gidiş-dönüşte (SS-TWR) kristal farkı $e$ (ppm) ve yanıt gecikmesi $T_r$ ile hata $\approx c\,e\,T_r/2$ olur:
+Tek yanlı gidiş-dönüşte (SS-TWR) kristal farkı $e$ (ppm) ve yanıt gecikmesi $T_r$ ile hata $\approx c\thinspace e\thinspace T_r/2$ olur:
 
 ```python
 c = 299792458
@@ -65,7 +65,7 @@ $d > \lambda/2$ ise birden çok açı aynı fazı verir. Kanal 9'da (7987,2 MHz)
 
 ### Channel Sounding
 
-Tonlar 1 MHz aralıklı olduğundan mesafe belirsizliği $c/(2\cdot1\,MHz) = 150$ m, ham ayrım $c/(2\cdot 75\,MHz) = 2$ m'dir. Alt metre doğruluğu ilk yol kestirimi (IFFT + süper çözünürlük) ve anten yolu çeşitlemesi sağlar.
+Tonlar 1 MHz aralıklı olduğundan mesafe belirsizliği $c/(2\cdot1\thinspace MHz) = 150$ m, ham ayrım $c/(2\cdot 75\thinspace MHz) = 2$ m'dir. Alt metre doğruluğu ilk yol kestirimi (IFFT + süper çözünürlük) ve anten yolu çeşitlemesi sağlar.
 
 ### GNSS alıcı kartı
 
