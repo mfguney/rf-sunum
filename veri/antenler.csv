@@ -1,0 +1,29 @@
+﻿ikon;ad;kazanc;bant;polarizasyon;boyut;nerede;avantaj;dezavantaj
+dipol;Yarım dalga dipol;2,15 dBi;%8-15;doğrusal;0,47 λ (868 MHz: 163 mm);Referans anten, yönlendirici çubuğu, TV;Toprak istemez, öngörülebilir;Dengeli besleme (balun) ister
+katlanmis;Katlanmış dipol;2,15 dBi;%15-25;doğrusal;0,47 λ;Yagi besleme elemanı, FM, UHF RFID etiketi;Geniş bant, ≈ 300 Ω yüksek empedans;4:1 balun gerekir
+monopol;Çeyrek dalga monopol (kamçı);"5,15 dBi sonsuz toprakta; küçük kartta 0-2";%10-20;doğrusal, dik;"λ/4 (868 MHz: 82 mm; 2,45 GHz: 29 mm)";Araç, modem, el telsizi, LoRa düğümü;Basit, verimli, ucuz;Toprak düzlemi antenin öteki yarısıdır
+yer_duzlemi;Yer düzlemli (radyalli) anten;2-3 dBi;%10;doğrusal, dik;λ/4 + 4 radyal;Ağ geçidi, telsiz baz istasyonu;45° radyal ile 50 Ω, çatı montajı kolay;Mekanik hacim
+ifa;Ters-F anten (IFA);1-3 dBi;%8-12;karışık;kol ≈ λ/4 (2,45 GHz FR-4: ≈ 21 mm);BLE, Wi-Fi, Zigbee kartları;PCB'ye çizilir, maliyeti sıfır, 50 Ω;Kart boyuna ve kasaya duyarlı
+mifa;Kıvrımlı ters-F (MIFA);−1 - 2 dBi;%4-7;karışık;≈ 15 × 6 mm (2,4 GHz);USB alıcı, küçük sensör;IFA'nın yarısı kadar yer;Bant ve verim düşer
+pifa;Düzlemsel ters-F (PIFA);1-4 dBi;%5-15;karışık;L + W ≈ λ/4, 5-10 mm yükseklik;Telefon, el terminali, LTE modem;Bedene karşı kısmen yönlü, çok bantlı yapılır;Yükseklik ister, 3B parça
+cip;Seramik çip anten;−2 - 2 dBi;%3-8;karışık;1,6×0,8 - 10×3 mm;Kulaklık, etiket, modül;En küçük yer, tekrarlanabilir;"Asıl ışıyan kart; keep-out ve ayar şart"
+halka;Halka (loop) anten;"küçük: −20 dBi; 1 λ: 3 dBi";küçük: < %1;doğrusal;çevre < λ/10 ya da ≈ λ;Kumanda (434 MHz), HF alıcı, etiket;El yakınında az kayar, manyetik alan;Küçük halka çok verimsiz
+bobin;Düzlemsel bobin (NFC/Qi);"ışımaz; k = 0,05-0,5";Q ile ayarlanır;manyetik;20×20 - 80×50 mm;NFC okuyucu, etiket, kablosuz şarj;PCB/FPC'ye çizilir;Metal yakınında ferrit gerekir
+ferrit;Ferrit çubuk anten;çok düşük;< %1;manyetik;10-200 mm;AM radyo, DCF77, LF uyandırma;km'lik dalga için cm'lik boy;Verici olarak verimsiz
+normal_sarmal;Normal kip sarmal (yay);−5 - 2 dBi;%1-5;doğrusal ağırlıklı;433 MHz: ≈ 17-35 mm;Kumanda, el telsizi, LoRa düğümü;λ/4'ün onda birine iner;Dar bant, elle ayar
+eksenel_sarmal;Eksenel kip sarmal;9-14 dBi;%50;dairesel;çevre ≈ λ, 3-12 tur;Uydu, telemetri, 2,4 GHz uzun menzil;Geniş bant, dairesel polarizasyon;"Uzun gövde; klasik formül 2-3 dB iyimser"
+yama;Mikroşerit yama;5-8 dBi (FR-4: 2-4);%1-4;doğrusal ya da dairesel;L ≈ λg/2 (2,45 GHz FR-4: 28 mm);GNSS, RFID, erişim noktası, radar dizisi;Düz, yönlü, arkası metal olabilir;Dar bant, FR-4'te kayıplı
+kare_seramik;Seramik kare yama;2-5 dBic;%1-2;sağ dairesel;25×25×4 mm (L1);GNSS alıcısı, RFID okuyucu;Küçük, dairesel polarizasyon;50+ mm toprak ister, kart boyuyla kayar
+yarik;Yarık (slot) anten;2-5 dBi;%5-15;doğrusal;≈ λ/2 yarık;Metal kasalı telefon, uçak, laptop;Metal gövdeyi antene çevirir;Yarığın arkasında boşluk gerekir
+vivaldi;Vivaldi;6-12 dBi;3:1 - 10:1;doğrusal;açıklık ≥ λ/2 (en alt frekans);UWB, yer radarı, geniş bant dizi;Çok geniş bant, PCB'ye basılır;Uzun gövde, uçtan ışıma
+uwb_monopol;Eliptik / dairesel UWB monopol;2-5 dBi;3-11 GHz;doğrusal;≈ 25×30 mm;UWB çapa ve etiket;Bütün UWB bandı, ucuz;Grup gecikmesi açıya göre değişebilir
+yagi;Yagi-Uda;7-15 dBi;%3-10;doğrusal;0,3-2 λ gövde;TV, 868 MHz noktadan noktaya, amatör;Hafif, ucuz, yönlü;Dar bant, dizilim hassas
+lpda;Log-periyodik (LPDA);6-9 dBi;2:1 - 10:1;doğrusal;en uzun eleman λ/2;EMC ölçümü, geniş bant TV;Sabit kazanç ve empedans;Aynı kazançta Yagi'den uzun
+boynuz;Boynuz (horn);10-25 dBi;%40-100+;doğrusal;açıklık λ - 10 λ;Ölçüm referansı, parabol beslemesi, radar;Hesaplanabilir kazanç, yüksek güç;Hacimli ve ağır
+parabol;Parabolik yansıtıcı;25-50+ dBi;beslemeye bağlı;beslemeye bağlı;çap 5-100+ λ;Uydu, mikrodalga hat, radyo astronomi;En ucuz yüksek kazanç;Hassas yönlendirme, rüzgâr yükü
+spiral;Arşimet spiral;3-6 dBic;10:1 ve üstü;dairesel;çap ≈ λ/π (en alt frekans);Yön bulma, elektronik harp, UWB;Frekanstan bağımsız desen;Çift yönlü ışır, emici boşluk ister
+diskon;Diskon;2 dBi;10:1;doğrusal, dik;koni kenarı ≈ λ/4 (en alt);Tarayıcı, SDR, spektrum izleme;Tek antenle 100 MHz - 1 GHz;Kazançsız
+dra;Dielektrik rezonatör (DRA);4-7 dBi;%5-20;doğrusal/dairesel;≈ λ / √εr;mmWave, 5G küçük hücre;İletken kaybı yok, yüksek verim;İşleme ve yapıştırma toleransı
+dizi;Faz dizili panel;6 + 10·log N dBi;%5-20;çift polarize olabilir;N × λ/2 aralık;5G, Starlink, radar;Elektronik hüzme, hareketli parça yok;Kanal başı RF zinciri, kalibrasyon, ısı
+lens;Lens (dielektrik / metamalzeme);15-35 dBi;geniş;beslemeye bağlı;çap 5-30 λ;77/60 GHz radar, seviye sensörü;Radom ile birleşir, montaj toleranslı;Kalınlık ve kayıp
+sizinti;Sızıntılı dalga / yarıklı koaksiyel;dağıtılmış;geniş;doğrusal;yüzlerce metre kablo;Tünel, metro, maden, asansör;Tünelde kesintisiz kapsama;Montaj ve kablo maliyeti

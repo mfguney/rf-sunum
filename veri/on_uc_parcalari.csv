@@ -1,0 +1,13 @@
+﻿parca;ornekler;secim_notu
+Ön uç modülü (PA+LNA+anahtar);2,4 GHz: nRF21540, SKY66112-11, RFX2401C · 868/915: SKY66423-11;"Menzili 6-20 dB artırır; e.i.r.p. sınırını ve harmonikleri yeniden kontrol et"
+Düşük gürültülü yükselteç (LNA);GNSS: MAX2659, BGA524N6 · geniş: SPF5189Z, PGA-103+, QPL9547;"Antene en yakın noktaya; önüne kablo koyma"
+Güç yükselteci (PA);"SE2435L, SKY65313, GVA-84+; GaN: CGH40010F";Harmonik filtresi, ısı yolu ve geri çekilme (OFDM'de 6-10 dB)
+SAW / BAW filtre;868 MHz SAW (B3xxx serisi), 2,4 GHz BAW: QPQ1907, 885071;"Hücresel ve Wi-Fi yan yana ise zorunlu; kayıp 1-2,5 dB"
+Balun ve tümleşik eşleme;Johanson 2450BM / 0868BM ailesi, ST BALF-, MLPF- serisi;"Çipe özel parça seç; 6-10 parçayı tek parçaya indirir"
+RF anahtarı;SKY13351, PE4259, BGS12P2L6;"Çeşitleme anteni, TX/RX ayırma; yalıtım 20-30 dB"
+Ayarlanabilir kondansatör / açıklık anahtarı;PE64906, BGSA14M2N10;Telefon ve LTE cihazında bant ve el etkisine göre ayar
+Çip anten;2450AT18A100 (2,4 GHz), 0868AT43A0020 (868 MHz), Ignion NN02-224 (çok bant);Üretici kartının boyutunu ve keep-out'unu birebir uygula
+FPC ve hazır anten;Taoglas FXP73 (2,4), FXUB63 (hücresel), CGGBP serisi (GNSS);"Sertifika ve zaman kazandırır; metalden ≥ 10 mm uzak tut"
+Sentezleyici ve SDR;"ADF4351, ADF5356, LMX2594, Si5351; AD9361, ADRV9002, LMS7002M";Faz gürültüsü ve sapkın (spur) kontrolü
+ESD koruma;PESD5V0-, ESD131-B1-W0201, ESD0P2RF;Kapasite ≤ 0,2-0,3 pF seç
+Kristal / TCXO;"NX2016SA, ECS-TXO; LoRa BW < 62,5 kHz ve GNSS'te TCXO";±10 ppm @ 868 MHz = ±8,7 kHz kayma

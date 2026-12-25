@@ -1,0 +1,25 @@
+﻿ad;duzey_1_4;yontem;lisans;ne_icin;sinir
+KiCad PCB Calculator / Saturn PCB Toolkit;1;kapalı formül;ücretsiz;50 Ω hat genişliği, via, akım;anten çözmez
+rfkit (bu depo);1;kapalı formül + NEC/FDTD örnekleri;ücretsiz, Python;link bütçesi, hat, eşleme, LoRa, radar, yama;ön boyutlandırma düzeyi
+TX-LINE / AppCAD;1;kapalı formül;ücretsiz;iletim hattı, kaskad, gürültü;Windows, sade
+SimSmith / Smith V4;1;Smith abağı;ücretsiz;eşleme ağı öğrenme ve çözüm;devre düzeyi
+4nec2;2;MoM (NEC-2);ücretsiz;"tel dipol, Yagi, sarmal; en iyileyici";dielektrik ve PCB yok
+xnec2c / PyNEC;2;MoM (NEC-2);açık kaynak;Linux ve betikle tel anten;dielektrik yok
+EZNEC Pro+ / MMANA-GAL;2;MoM;ücretsiz;amatör anten, toprak etkisi;tel yapılar
+Qucs-S / scikit-rf;2;devre, S-parametre;açık kaynak;eşleme, filtre, VNA dosyası işleme;3B alan yok
+Sonnet Lite;3;2,5B MoM;ücretsiz sürüm;düzlemsel filtre, bağlaştırıcı;küçük bellek sınırı
+openEMS;3;FDTD (EC-FDTD);açık kaynak;PCB anten, yama, UWB, kasa etkisi;betikle model, dikkatli ağ ister
+gprMax / Meep;3;FDTD;açık kaynak;"yer radarı; fotonik ve dalga yapıları";anten kılavuzu az
+Palace;3;FEM;açık kaynak;paralel 3B FEM, rezonatör;arayüz yok
+MATLAB Antenna Toolbox;3;MoM, FEM;ticari;hazır anten kataloğu, dizi, PCB;büyük modelde yavaş
+CST Studio Suite (Learning/Student Edition);3;FIT, FEM, MoM;ücretsiz, ağ sınırlı;profesyonel arayüzü öğrenmek;ağ hücresi sınırı
+CST Studio Suite;4;FIT zaman, FEM, MLFMM;ticari;geniş bant anten, telefon, SAR, EMC;yüksek fiyat
+Ansys HFSS;4;FEM, IE, SBR+;ticari (öğrenci sürümü var);yüksek Q, konnektör, faz dizi, AiP;RAM tüketimi, yüksek fiyat
+Altair Feko;4;MoM, MLFMM, PO/UTD;ticari;araç, gemi, uçak üstü anten yerleşimi;ince PCB detayı zor
+Keysight ADS + Momentum / RFPro;4;devre + 2,5B/3B;ticari;PA, LNA, MMIC, eşleme ve kart birlikte;yüksek fiyat
+Cadence AWR Microwave Office;4;devre + AXIEM/Analyst;ticari;ön uç, filtre, yük-çekme;yüksek fiyat
+COMSOL RF Module;4;FEM, çoklu fizik;ticari;ısı + RF, tıbbi, plazma;anten kütüphanesi sınırlı
+Antenna Magus;4;sentez kataloğu;ticari;350+ anten türünden ön tasarım;son çözüm CST/Feko'da
+Optenni Lab;4;eşleme en iyileme;ticari;çok bantlı eşleme, anahtarlı ayar;anten modeli dışarıdan
+Remcom XFdtd / Wireless InSite;4;FDTD / ışın izleme;ticari;"SAR, 5G cihaz; kapsama";yüksek fiyat
+Radio Mobile / SPLAT! / CloudRF;2;arazi yayılım modeli;ücretsiz / bulut;LoRa ağ geçidi yeri, kapsama haritası;bina içi zayıf
