@@ -174,7 +174,7 @@ for c in e.l_agi(zl, f):
 
 ### Bode-Fano
 
-$$\int_0^\infty \ln\frac{1}{|\Gamma|}\thinspace d\omega \le \frac{\pi}{RC} \thickspace \Rightarrow\thickspace  |\Gamma|_{min} \approx e^{-\pi/(Q\cdot FBW)}$$
+$$\int_0^\infty \ln\frac{1}{|\Gamma|}\thinspace d\omega \le \frac{\pi}{RC} \thinspace \Rightarrow\thinspace  |\Gamma|_{min} \approx e^{-\pi/(Q\cdot FBW)}$$
 
 ```python
 import math

@@ -256,7 +256,7 @@ print(t.menzil_m(izin, 2.44e9, n=3.0))   # ofis ~17 m
 
 ### Gürültü, SNR ve duyarlılık
 
-$$S_{min} = -174 + 10\log_{10}(BW) + NF + SNR_{min}\thickspace \thickspace  [dBm]$$
+$$S_{min} = -174 + 10\log_{10}(BW) + NF + SNR_{min}\quad [dBm]$$
 
 | Radyo | BW | NF | Gerekli SNR | Hesaplanan duyarlılık |
 |---|---|---|---|---|
